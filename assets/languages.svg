@@ -1,10 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240" width="420" height="240" role="img">
-<rect width="419" height="239" x=".5" y=".5" rx="12" fill="#0d0d0d" stroke="#363636"/>
-<g font-family="system-ui, sans-serif">
-<title>Linguagens</title><text x="22" y="34" fill="#f2a7c3" font-size="19" font-weight="bold">Linguagens</text>
-<text x="22" y="65" fill="#eeeeee" font-size="14">Rich Text Format</text><text x="398" y="65" text-anchor="end" fill="#f2a7c3" font-size="14" font-weight="bold">39.0%</text>
-<text x="22" y="93" fill="#eeeeee" font-size="14">Jupyter Notebook</text><text x="398" y="93" text-anchor="end" fill="#f2a7c3" font-size="14" font-weight="bold">14.7%</text>
-<text x="22" y="121" fill="#eeeeee" font-size="14">C#</text><text x="398" y="121" text-anchor="end" fill="#f2a7c3" font-size="14" font-weight="bold">13.7%</text>
-<text x="22" y="149" fill="#eeeeee" font-size="14">TypeScript</text><text x="398" y="149" text-anchor="end" fill="#f2a7c3" font-size="14" font-weight="bold">7.6%</text>
-<text x="22" y="177" fill="#eeeeee" font-size="14">HLSL</text><text x="398" y="177" text-anchor="end" fill="#f2a7c3" font-size="14" font-weight="bold">7.4%</text>
-<text x="22" y="223" fill="#aaaaaa" font-size="11">Bytes de código nos repositórios públicos próprios</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" width="600" height="260" role="img" aria-labelledby="title">
+<title id="title">Linguagens utilizadas</title>
+<rect x=".5" y=".5" width="599" height="259" rx="12" fill="#0d0d0d" stroke="#553b47"/>
+<g font-family="system-ui,sans-serif"><text x="24" y="32" fill="#f2a7c3" font-size="19" font-weight="bold">Linguagens utilizadas</text>
+<rect x="24.000" y="49" width="133.021" height="12" fill="#f2a7c3"/>
+<circle cx="30" cy="80" r="5" fill="#f2a7c3"/><text x="44" y="84" font-size="14" fill="#eeeeee">Jupyter Notebook</text><text x="576" y="84" text-anchor="end" font-size="14" fill="#f2a7c3">24.1%</text>
+<rect x="157.021" y="49" width="123.759" height="12" fill="#cf83a3"/>
+<circle cx="30" cy="104" r="5" fill="#cf83a3"/><text x="44" y="108" font-size="14" fill="#eeeeee">C#</text><text x="576" y="108" text-anchor="end" font-size="14" fill="#f2a7c3">22.4%</text>
+<rect x="280.780" y="49" width="68.402" height="12" fill="#ad6585"/>
+<circle cx="30" cy="128" r="5" fill="#ad6585"/><text x="44" y="132" font-size="14" fill="#eeeeee">TypeScript</text><text x="576" y="132" text-anchor="end" font-size="14" fill="#f2a7c3">12.4%</text>
+<rect x="349.181" y="49" width="66.955" height="12" fill="#85465f"/>
+<circle cx="30" cy="152" r="5" fill="#85465f"/><text x="44" y="156" font-size="14" fill="#eeeeee">HLSL</text><text x="576" y="156" text-anchor="end" font-size="14" fill="#f2a7c3">12.1%</text>
+<rect x="416.136" y="49" width="52.949" height="12" fill="#70465a"/>
+<circle cx="30" cy="176" r="5" fill="#70465a"/><text x="44" y="180" font-size="14" fill="#eeeeee">PLpgSQL</text><text x="576" y="180" text-anchor="end" font-size="14" fill="#f2a7c3">9.6%</text>
+<rect x="469.085" y="49" width="106.915" height="12" fill="#583849"/>
+<circle cx="30" cy="200" r="5" fill="#583849"/><text x="44" y="204" font-size="14" fill="#eeeeee">Outras</text><text x="576" y="204" text-anchor="end" font-size="14" fill="#f2a7c3">19.4%</text>
+<text x="24" y="244" font-size="11" fill="#b3b3b3">Bytes nos repositórios públicos próprios · documentação excluída</text></g></svg>
