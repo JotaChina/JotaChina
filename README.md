@@ -88,8 +88,8 @@ Me interesso especialmente por temas como:
 ## GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=JotaChina&show_icons=true&theme=transparent" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JotaChina&layout=compact&theme=transparent" />
+  <img width="420" src="./assets/stats.svg" alt="Estatísticas públicas do GitHub" />
+  <img width="420" src="./assets/languages.svg" alt="Linguagens dos repositórios públicos" />
 </p>
 
 ---
