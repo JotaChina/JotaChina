@@ -2,15 +2,6 @@
   <img src="./assets/banner-dark.svg" alt="Jota banner" width="100%" />
 </p>
 
-<h1 align="center">Jota</h1>
-<p align="center">
-  <strong>Mestre em Computação</strong> · Software Development · Infrastructure & Automation · Cloud & Security
-</p>
-
-<p align="center">
-  CÓDIGO E CULTURA UNDEGROUND
-</p>
-
 ---
 
 ## Salve! 👋
